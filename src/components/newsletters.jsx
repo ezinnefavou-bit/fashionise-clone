@@ -36,3 +36,4 @@ function newsletters(){
         </>
     )
 }
+export default newsletters;
