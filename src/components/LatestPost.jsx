@@ -19,7 +19,7 @@ function LatestPost(){
             How to check if the product is good quality or not
           </h3>
           <p className="text-gray-500 mt-2">
-            January 15, 2026 • By Franklyn
+            August 6, 2026 • By Favour
           </p>
         </div>
 
@@ -36,7 +36,7 @@ function LatestPost(){
             The best foundation you can find on sale
           </h3>
           <p className="text-gray-500 mt-2">
-            January 12, 2026 • By Franklyn
+            August 6, 2026 • By Favour
           </p>
         </div>
 
@@ -53,7 +53,7 @@ function LatestPost(){
             Some great products for blasting fashion 
           </h3>
           <p className="text-gray-500 mt-2">
-            January 10, 2026 • By Franklyn
+            August 6, 2026 • By Favour
           </p>
         </div>
       </div>

@@ -1,18 +1,25 @@
-import header from "./components/header";
-import hero from "./components/hero";
-import LatestPost from "./components/latest-post";
+import Header from "./components/Header";
+import Hero from "./components/Hero";
+import LatestPost from "./components/LatestPost";
+import Newsletters from "./components/Newsletters";
+import Topvideos from "./components/Topvideos";
+import PopularPosts from "./components/PopularPost"
+import Footer from "./components/Footer"
+import Shopitnow from "./components/Shopitnow"
 
 function app() {
   return (
     <>
-      <header />
-      <hero />
-      <latest-post />
-      <popularPosts />
-      <topvideos />
-      <shopitnow />
-      <newsletters />
+      <Header />
+      <Hero />
+      <LatestPost />
+      <PopularPosts />
+      <Topvideos />
+      <Shopitnow />
+      <Newsletters />
       <footer />
     </>
   );
 }
+
+export default app;

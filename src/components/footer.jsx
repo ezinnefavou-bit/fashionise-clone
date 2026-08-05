@@ -1,4 +1,4 @@
-function footer (){
+function Footer (){
     return(
         <>
         
@@ -62,3 +62,5 @@ function footer (){
         </>
     )
 }
+
+export default Footer;

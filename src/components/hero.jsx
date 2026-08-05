@@ -1,11 +1,11 @@
-function hero(){
+function Hero(){
     return(
         <>
 
 <section className="relative h-[700px]">
       
       <img
-        src={heroImage}
+        src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=600&q=80"
         alt="Fashion Hero"
         className="absolute inset-0 w-full h-full object-cover"
       />
@@ -28,17 +28,11 @@ function hero(){
         </p>
       </div>
 
-      <button className="absolute left-6 top-1/2 -translate-y-1/2 text-white text-3xl z-20">
-        <FaChevronLeft />
-      </button>
-
-      <button className="absolute right-6 top-1/2 -translate-y-1/2 text-white text-3xl z-20">
-        <FaChevronRight />
-      </button>
+      
     </section>
 
 
         </>
     )
 }
-export default hero;
+export default Hero;
